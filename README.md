@@ -1,6 +1,6 @@
 # BlinkIT Grocery Sales Analysis
 
-**Student:** Smaran Jaianand | **Project:** SapphireIQ | **Tools:** Python, Pandas, NumPy, Matplotlib, Jupyter and Excel
+**Student:** Smaran Jaianand | **Project:** SapphireIQ | **Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 ## 1. Project overview
 
@@ -26,11 +26,11 @@ The original workbook has **8,523 rows and 12 columns**, covering **1,559 item I
 | Average rating | Sum of ratings divided by the number of rated records |
 | Group sales | Sum of sales by item type, outlet, size, location tier or other group |
 
-## 5. Dashboard preview
+## 5. Notebook chart preview
 
 ![BlinkIT sales dashboard](screenshots/dashboard.png)
 
-[PDF preview](screenshots/dashboard.pdf) · [Excel dashboard](dashboard/BlinkIT_Dashboard.xlsx) · [Python notebook](notebooks/blinkit_sales_analysis.ipynb)
+[PDF preview](screenshots/dashboard.pdf) · [Python notebook](notebooks/blinkit_sales_analysis.ipynb)
 
 ## 6. Key findings
 
@@ -48,9 +48,7 @@ The original workbook has **8,523 rows and 12 columns**, covering **1,559 item I
 
 ## 8. How to use
 
-Open the Excel dashboard and use the **Location tier**, **Outlet size** and **Outlet type** drop-downs. The four KPIs and charts update together. Choose **All** to reset a filter. The preview shows the unfiltered dashboard summary.
-
-For the analysis, run `python -m pip install -r requirements.txt` and open the notebook in Jupyter. Run its cells from top to bottom. The notebook covers the data checks, group comparisons, correlations, and charts.
+From the repo folder, run `python -m pip install -r requirements.txt` and then `jupyter notebook`. Open `notebooks/blinkit_sales_analysis.ipynb` and run the cells from top to bottom. The notebook reads the original .xlsx file and shows the data checks, comparisons, and charts. The .xlsx is the source data, not an Excel dashboard.
 
 ## 9. Limitations
 
